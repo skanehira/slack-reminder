@@ -1,6 +1,6 @@
 module github.com/skanehira/slack-reminder
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.5
@@ -17,5 +17,5 @@ require (
 	github.com/spf13/pflag v1.0.5 // indirect
 	golang.org/x/sys v0.0.0-20220804214406-8e32c043e418 // indirect
 	golang.org/x/term v0.0.0-20220722155259-a9ba230a4035 // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
